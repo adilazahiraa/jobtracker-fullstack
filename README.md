@@ -1,11 +1,22 @@
-## Description
-JobTracker is a modern fullstack web application designed to help users organize and manage their job-seeking journey in one place.
+# JobTracker
 
-Features include:
-- Job application tracking
-- Interview preparation notes
-- Mood reflection journal
-- Career wishlist management
-- Silent wins / progress tracking
+A modern fullstack job tracking web application designed to help users organize applications, interviews, and career progress in one calm and elegant workspace.
 
-Built using React, ASP.NET Core Web API, and PostgreSQL.
+## Tech Stack
+
+* React
+* ASP.NET Core Web API
+* PostgreSQL
+* Tailwind CSS
+
+## Features
+
+* Login & Register Authentication
+* Job Application Tracking
+* Interview Management
+* Career Progress Dashboard
+* Modern Minimal UI
+
+## Author
+
+Adila Zahira Hasyati
